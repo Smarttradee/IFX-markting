@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partner Program — MT5 Registered Broker</title>
+<meta name="description" content="For algo, advisory and franchise owners: earn from every client trade with Revenue Share or the IB model.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F5F6F8;font-family:Inter,system-ui,sans-serif;color:#111827;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;margin:0}
+a{color:#1D4ED8}a:hover{color:#1E3A8A}
+button,input,textarea{font-family:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.dark{background:#0B1220;color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0}
+.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
+.logo span{font-weight:500;color:#9CA3AF}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:10px;border:none;background:#1D4ED8;color:#fff;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#1E40AF;color:#fff}
+.btn:disabled{background:#9CA3AF;cursor:not-allowed}
+.btn-ghost{background:#fff;color:#111827;border:1.5px solid #D1D5DB}
+.btn-ghost:hover{background:#F3F4F6;color:#111827}
+.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start;padding:40px 0 72px}
+.hero-text{flex:1 1 420px;min-width:0;padding-top:24px}
+.pill{display:inline-block;border:1px solid #334155;color:#BFDBFE;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.08;margin:20px 0 16px}
+.hero p{font-size:19px;line-height:1.55;color:#CBD5E1;margin:0 0 28px}
+.ticks{display:flex;flex-direction:column;gap:12px;font-size:16px;color:#E2E8F0}
+.ticks div{display:flex;gap:10px;align-items:center}
+.card{flex:1 1 440px;min-width:0;background:#fff;color:#111827;border-radius:18px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.meta{display:flex;justify-content:space-between;font-size:13px;color:#4B5563;font-weight:600}
+.bar{height:6px;background:#E5E7EB;border-radius:999px;margin:10px 0 22px;overflow:hidden}
+.bar i{display:block;height:100%;background:#1D4ED8;border-radius:999px;transition:width .25s}
+.card h2{font-size:23px;line-height:1.3;margin-bottom:6px}
+.help{font-size:14px;color:#4B5563;margin:0 0 18px;line-height:1.5}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{width:100%;min-height:52px;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;padding:12px 16px;border-radius:12px;font-size:15px;font-weight:500;cursor:pointer;color:#111827;border:1.5px solid #E5E7EB;background:#fff}
+.opt.main{font-weight:700;border-color:#93C5FD;background:#F8FAFF}
+.opt.on{border:2px solid #1D4ED8;background:#EFF6FF}
+.tag{background:#1D4ED8;color:#fff;font-size:11px;font-weight:700;padding:4px 8px;border-radius:999px;white-space:nowrap}
+label.f{display:block;font-size:14px;font-weight:600;margin:18px 0 6px}
+.inp{width:100%;min-height:48px;border:1.5px solid #D1D5DB;border-radius:10px;padding:12px 14px;font-size:16px;line-height:1.5}
+.inp:focus{outline:2px solid #1D4ED8;outline-offset:1px;border-color:#1D4ED8}
+.navbtns{display:flex;gap:12px;margin-top:22px}
+.navbtns .btn:last-child{flex:1}
+.kicker{font-size:13px;font-weight:700;color:#1D4ED8;letter-spacing:.04em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{background:#EEF2FF;color:#1E3A8A;font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px}
+.prio{background:#FEF3C7;color:#78350F;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600;margin-bottom:12px}
+.linkbtn{margin-top:10px;width:100%;min-height:44px;background:none;border:none;color:#1D4ED8;font-size:14px;font-weight:600;cursor:pointer}
+section{padding:64px 0}
+.h2{font-size:clamp(26px,3.5vw,34px);margin-bottom:20px}
+.sub{font-size:17px;color:#4B5563;margin:-12px 0 28px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid5{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.box{background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:24px}
+.box h3{font-size:22px;margin-bottom:6px}
+.box p{font-size:16px;color:#374151;margin:0 0 14px;line-height:1.5}
+.lines{font-size:15px;line-height:2}
+.small-t{font-weight:700;font-size:17px}
+.small-d{color:#4B5563;font-size:15px;margin-top:6px;line-height:1.5}
+.split{display:flex;flex-wrap:wrap;gap:48px}
+.split>div{flex:1 1 420px;min-width:0}
+.callout{background:#EFF6FF;border:1.5px solid #1D4ED8;border-radius:14px;padding:18px 20px;font-size:17px;font-weight:700;line-height:1.5;color:#0B1220}
+.list{font-size:16px;line-height:1.6;color:#374151;margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.step{display:flex;gap:16px;margin-bottom:18px}
+.num{flex:0 0 40px;height:40px;border-radius:50%;background:#1D4ED8;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.white{background:#fff;border-top:1px solid #E5E7EB;border-bottom:1px solid #E5E7EB}
+.faq{display:flex;flex-direction:column;gap:12px}
+.faq details{background:#fff;border:1px solid #E5E7EB;border-radius:12px;padding:16px 20px}
+.faq summary{font-weight:700;cursor:pointer;min-height:28px}
+.faq details p{color:#374151;margin:8px 0 0}
+.video{background:#0B1220;border-radius:16px;aspect-ratio:16/9;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:24px;text-align:center;color:#fff;overflow:hidden}
+.video iframe,.video video{width:100%;height:100%;border:0;border-radius:12px}
+.play{width:72px;height:72px;border-radius:50%;background:#1D4ED8;display:flex;align-items:center;justify-content:center}
+.vlabel{font-size:13px;font-weight:700;color:#93C5FD;letter-spacing:.04em}
+.vquote{font-size:18px;line-height:1.5;max-width:560px;color:#E2E8F0}
+.rec{border:2px solid #1D4ED8}
+.rec .k{font-size:12px;font-weight:700;color:#1D4ED8;letter-spacing:.05em}
+.alt .k{font-size:12px;font-weight:700;color:#4B5563;letter-spacing:.05em}
+.book{margin-top:40px;background:#fff;border:1px solid #E5E7EB;border-radius:18px;padding:28px;display:flex;flex-wrap:wrap;gap:28px}
+.book>div{flex:1 1 320px;min-width:0}
+.cal{min-height:520px;border:2px dashed #CBD5E1;border-radius:14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;color:#4B5563;background:#F8FAFC}
+.cal.live{border:none;padding:0;background:none;display:block}
+.cal iframe{width:100%;min-height:640px;border:0}
+footer{font-size:14px;line-height:1.6;color:#CBD5E1}
+footer a{color:#93C5FD}
+.hide{display:none!important}
+/* popup */
+.gate{position:fixed;inset:0;z-index:999;background:rgba(11,18,32,.78);display:flex;align-items:center;justify-content:center;padding:16px}
+.gate-box{width:100%;max-width:460px;max-height:100%;overflow-y:auto;background:#fff;border-radius:18px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.gate-tag{display:inline-block;background:#EFF6FF;color:#1E3A8A;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;letter-spacing:.04em}
+.gate h2{font-size:30px;line-height:1.2;margin:14px 0 8px}
+.gate p{font-size:15px;color:#374151;line-height:1.55;margin:0 0 4px}
+.err{margin-top:12px;background:#FEF2F2;color:#991B1B;border-radius:8px;padding:10px 12px;font-size:14px;font-weight:600}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13px;color:#374151;line-height:1.45;cursor:pointer}
+.consent input{width:20px;height:20px;margin:0;flex:0 0 20px}
+.req{color:#B91C1C}
+body.locked{overflow:hidden}
+@media (max-width:600px){.card,.gate-box,.book{padding:20px}.hero{padding-top:16px;gap:28px}.hero-text{padding-top:0}.hero p{font-size:17px}section{padding:48px 0}}
+</style>
+</head>
+<body>
+
+<div class="dark">
+  <div class="wrap nav">
+    <div class="logo">MT5 Registered Broker <span>Partners</span></div>
+    <a class="btn" href="#start">Become a partner</a>
+  </div>
+  <div class="wrap hero" id="start">
+    <div class="hero-text">
+      <div class="pill">For algo, advisory &amp; franchise owners</div>
+      <h1>Your clients trade every day. Start earning from every trade.</h1>
+      <p>Partner with MT5 Registered Broker through Revenue Share or the IB model. Answer a few quick questions and we'll show you the plan built for your business.</p>
+      <div class="ticks">
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>No joining fee</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Live dashboard for every client, lot and payout</div>
+        <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Dedicated partner manager and marketing support</div>
+      </div>
+    </div>
+    <div class="card" id="formCard" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="wrap hide" id="plan">
+  <section style="padding-bottom:24px">
+    <h2 class="h2" id="planHead"></h2>
+    <div style="display:flex;flex-wrap:wrap;gap:28px;align-items:stretch">
+      <div style="flex:3 1 520px;min-width:0">
+        <div class="video" id="video"></div>
+        <div id="figure" style="margin-top:12px;font-size:15px;color:#374151"></div>
+      </div>
+      <div style="flex:2 1 320px;min-width:0;display:flex;flex-direction:column;gap:14px">
+        <div class="box rec"><div class="k">RECOMMENDED FOR YOU</div><h3 id="recName" style="margin-top:6px"></h3><p id="recText" style="margin:0"></p></div>
+        <div class="box alt"><div class="k">ALSO AVAILABLE</div><h3 id="altName" style="margin-top:6px;font-size:19px"></h3><p id="altText" style="margin:0"></p></div>
+      </div>
+    </div>
+    <div class="book">
+      <div>
+        <h2 style="font-size:28px;margin-bottom:10px">Pick a time for your partner call</h2>
+        <p style="font-size:16px;color:#374151;line-height:1.55;margin:0 0 16px"><span id="callText"></span> You'll get a WhatsApp confirmation and a Google Meet link right away, a reminder on the morning of the call, and another 15 minutes before.</p>
+        <div style="font-size:14px;font-weight:600;color:#4B5563;margin-bottom:8px">Already filled in from your answers:</div>
+        <div id="prefill"></div>
+      </div>
+      <div><div class="cal" id="cal"></div></div>
+    </div>
+  </section>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="h2">Two ways to partner</h2>
+    <p class="sub">Choose the model that fits your business. You can switch as you grow.</p>
+    <div class="grid2">
+      <div class="box"><h3>Revenue Share</h3><p>A share of the revenue your referred clients generate.</p>
+        <div class="lines"><div><strong>Your share:</strong> [X]% of net revenue</div><div><strong>Paid:</strong> Monthly</div><div><strong>Best for:</strong> Large, active client bases that trade often</div></div></div>
+      <div class="box"><h3>IB (Introducing Broker)</h3><p>A fixed rebate for every lot your clients trade.</p>
+        <div class="lines"><div><strong>Your rebate:</strong> $[X] per standard lot</div><div><strong>Paid:</strong> [Weekly / Monthly]</div><div><strong>Best for:</strong> Any size, simple per-trade earnings</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="white">
+  <section class="wrap split">
+    <div>
+      <h2 class="h2">Who this is for</h2>
+      <div class="callout">You run an algo, advisory or franchise business, with a sales or telecalling team that already brings in clients.</div>
+      <div class="list">
+        <div>• Existing IBs and introducers</div>
+        <div>• Trading communities, coaching centres and academies</div>
+        <div>• Stock market businesses, fund managers, prop firms and fintech tools</div>
+      </div>
+      <p style="font-size:14px;color:#4B5563;margin-top:16px">Not a fit: individual traders with no client base.</p>
+    </div>
+    <div>
+      <h2 class="h2">How it works</h2>
+      <div class="step"><div class="num">1</div><div><div class="small-t">Answer a few questions</div><div class="small-d">Tell us about your business. It takes about a minute.</div></div></div>
+      <div class="step"><div class="num">2</div><div><div class="small-t">Get your plan on a call</div><div class="small-d">Our partner manager shows the numbers for your business.</div></div></div>
+      <div class="step"><div class="num">3</div><div><div class="small-t">Start earning</div><div class="small-d">Sign the partner agreement, get your link and dashboard, refer clients.</div></div></div>
+    </div>
+  </section>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2 class="h2">What you get</h2>
+    <div class="grid5">
+      <div class="box"><div class="small-t">Partner link and tracking</div><div class="small-d">Every client you refer is tracked to you.</div></div>
+      <div class="box"><div class="small-t">Live dashboard</div><div class="small-d">Clients, volume and earnings, updated as trades happen.</div></div>
+      <div class="box"><div class="small-t">Partner manager</div><div class="small-d">One person who knows your business and your numbers.</div></div>
+      <div class="box"><div class="small-t">Marketing and team support</div><div class="small-d">Creatives, landing pages, and a ready pitch for your callers.</div></div>
+      <div class="box"><div class="small-t">White-label option</div><div class="small-d">For larger partners who want their own brand.</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">Questions</h2>
+    <div class="faq">
+      <details><summary>Do I pay anything to join?</summary><p>No. Joining is free.</p></details>
+      <details><summary>Can I start with IB and move to Revenue Share later?</summary><p>Yes. We review your plan as your business grows.</p></details>
+      <details><summary>How do I track my earnings?</summary><p>Through your live partner dashboard.</p></details>
+      <details><summary>Which countries do you accept?</summary><p>[List of supported countries]</p></details>
+      <details><summary>When do I get paid?</summary><p>[Payout schedule and method]</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="dark">
+  <div class="wrap" style="padding:40px 24px">
+    <div class="logo" style="font-size:18px;color:#fff">MT5 Registered Broker</div>
+    <div style="margin-top:8px">[Company name] · Licence [number] · Regulated by [regulator]</div>
+    <div style="margin-top:12px"><strong style="color:#fff">Risk warning:</strong> [The broker's exact, approved CFD risk warning]</div>
+    <div style="margin-top:12px"><a href="#">Privacy policy</a> · <a href="#">Terms</a> · Contact: [email / WhatsApp]</div>
+  </div>
+</footer>
+
+<!-- Lead magnet popup (opens 5 seconds after page load) -->
+<div class="gate hide" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <form class="gate-box" id="gateForm" novalidate>
+    <div class="gate-tag">ONLY FOR TRADING BUSINESS OWNERS</div>
+    <h2 id="gateTitle">Earn From Every Client Trade</h2>
+    <p>A free guide for business owners: Revenue Share vs IB, earning examples, and how to use your sales team. Sent on WhatsApp.</p>
+    <label class="f" for="lmName">Your name <span class="req">*</span></label>
+    <input class="inp" id="lmName" type="text" autocomplete="name" placeholder="Full name" required>
+    <label class="f" for="lmPhone" style="margin-top:14px">WhatsApp number, with country code <span class="req">*</span></label>
+    <input class="inp" id="lmPhone" type="tel" autocomplete="tel" placeholder="+971 50 123 4567" required>
+    <label class="consent"><input type="checkbox" id="lmConsent"><span>I agree to receive the guide and partner updates on WhatsApp.</span></label>
+    <div class="err hide" id="lmErr" role="alert"></div>
+    <button class="btn" type="submit" style="margin-top:18px;width:100%;min-height:52px">Send me the free guide</button>
+    <p style="font-size:12px;color:#4B5563;text-align:center;margin-top:10px">We never share your number. Unsubscribe anytime.</p>
+  </form>
+</div>
+
+<script>
+/* =================== SETTINGS: fill these in =================== */
+const CONFIG = {
+  BRAND: 'MT5 Registered Broker',
+  SHEET_WEBHOOK_URL: '',   // Google Apps Script web app URL (Deploy → Web app). Empty = nothing is sent.
+  BOOKING_URL: '',         // Cal.com booking link, e.g. https://cal.com/your-team/partner-call
+  POPUP_DELAY_MS: 5000,
+  // Video link per script (YouTube embed or .mp4). Leave '' to show the placeholder.
+  VIDEOS: { P: '', A: '', B: '', C: '', D: '', E: '', F: '', G: '', H: '', I: '', GEN: '' }
+};
+/* =============================================================== */
+
+const B = CONFIG.BRAND;
+const TYPES = [
+  { v:'algo', main:true, label:'I run an algo-trading business', name:'Algo-trading business', script:'E', def:'rs', head:'Here is how algo businesses earn with '+B,
+    q2:['Which platform does your algo run on?',['MT4','MT5','cTrader','Other']],
+    q3:['How many users run your algo?',['Under 20','20–100','100–500','500+']],
+    earn:['How do you charge for your algo?',[['One-time cost','algo_once'],['Monthly subscription','algo_monthly'],['Profit sharing','algo_ps'],['Free, I earn from the broker','algo_free'],['Other','other']],'Price in USD, and profit share % if any'] },
+  { v:'advisory', main:true, label:'I run an advisory or signal business', name:'Advisory / signal business', script:'D', def:'rs', head:'Here is how advisory businesses earn with '+B,
+    q2:['How do your clients follow your calls?',['They trade themselves','Copy trading','Managed accounts']],
+    q3:['Which markets do you cover?',['Forex','Gold','Indices','Crypto','Stocks']],
+    earn:['How do you charge your clients?',[['Profit sharing','adv_ps'],['Fixed monthly fee','adv_fee'],['One-time fee','adv_fee'],['Free calls, I earn elsewhere','other'],['Other','other']],'Profit share % (e.g. 30%) or fee amount'] },
+  { v:'franchise', main:true, label:'I run a franchise (advisory, algo, brokerage or education)', name:'Franchise owner', script:'F', def:'ib', head:'Here is how franchise owners earn with '+B,
+    q2:['What kind of franchise?',['Advisory','Algo','Brokerage','Education']],
+    q3:['Do you have sub-franchises or partners under you?',['Yes','No','Planning to']],
+    earn:['How does your franchise earn?',[['Franchise fee from branches','fr'],['Share of branch revenue','fr'],['Both','fr'],['Other','other']],'Fee amount and/or revenue share %'] },
+  { v:'ib', label:'I am an existing IB / introducer', name:'Existing IB', script:'A', def:'ib', head:'Here is what your volume is worth with '+B,
+    q2:['How do you earn from your broker today?',['Per-lot rebate','Revenue share','Nothing fixed yet']],
+    q3:['How many clients trade each month?',['Under 20','20–100','100–500','500+']],
+    earn:['What rebate do you get per lot today?',[['Under $3','ib_low'],['$3–$6','ib_low'],['$6–$10','ib_high'],['$10+','ib_high'],['Revenue share instead','other'],['Other','other']],'Exact rebate per standard lot (e.g. $7)'] },
+  { v:'community', label:'I run a trading community', name:'Trading community', script:'B', def:'size', head:'Here is how trading communities earn with '+B,
+    q2:['Where is most of your community?',['Telegram','WhatsApp','Discord','Other']],
+    q3:['How often do you share trade ideas?',['Daily','Weekly','Rarely']],
+    earn:['How do you earn from your community today?',[['Paid membership','other'],['Course fees','other'],['Sponsors or affiliates','other'],['Not earning yet','other'],['Other','other']],'Approximate amount per month'] },
+  { v:'influencer', label:'I am a finance YouTuber or influencer', name:'Finance creator', script:'B', def:'ib', head:'Here is how finance creators earn with '+B,
+    q2:['Your main platform?',['YouTube','Instagram','X','Telegram']],
+    q3:['How many followers?',['Under 10k','10k–100k','100k–1M','1M+']],
+    earn:['How do you earn from your audience today?',[['Sponsors or affiliates','other'],['Paid membership','other'],['Not earning yet','other'],['Other','other']],'Approximate amount per month'] },
+  { v:'coaching', label:'I run a trading coaching centre or academy', name:'Coaching centre', script:'C', def:'ib', head:'Here is how coaching centres earn with '+B,
+    q2:['Students per batch?',['Under 20','20–50','50–200','200+']],
+    q3:['Do your students trade live after the course?',['Most do','Some do','Not yet']],
+    earn:['How do you earn today?',[['Course fees','other'],['Paid membership','other'],['Other','other']],'Approximate amount per month'] },
+  { v:'stock', label:'I run a stock market business', name:'Stock market business', script:'G', def:'ib', head:'Here is how stock market businesses earn with '+B,
+    q2:['What do you run?',['Sub-broker or authorised person','Research or advisory','Equity coaching','Other']],
+    q3:['Do your clients also ask for forex, gold or global indices?',['Yes','Some','No']],
+    earn:['How do you earn today?',[['Brokerage share','other'],['Advisory fee','other'],['Course fee','other'],['Other','other']],'Typical amount or %'] },
+  { v:'fund', label:'I manage funds or accounts (PAMM, MAM)', name:'Fund / account manager', script:'H', def:'rs', head:'Here is how fund managers earn with '+B,
+    q2:['Your setup?',['PAMM','MAM','Copy trading','Other']],
+    q3:['Assets you manage?',['Under $100k','$100k–$1M','$1M–$10M','$10M+']],
+    earn:['What is your fee structure?',[['Performance fee only','other'],['Management + performance fee','other'],['Other','other']],'Performance fee % and management fee %'] },
+  { v:'prop', label:'I run a prop firm, trading app or fintech tool', name:'Prop firm / fintech', script:'I', def:'rs', head:'Here is how trading products earn with '+B,
+    q2:['What do you offer?',['Prop challenges','Trading app','Analytics tool','Other']],
+    q3:['Do you need broker tech integration (API, MT5 bridge)?',['Yes','No','Not sure']],
+    earn:['How do you earn today?',[['Subscriptions','other'],['Challenge fees','other'],['Other','other']],'Approximate amount per month'] },
+  { v:'other', label:'Other business in the trading industry', name:'Trading-industry business', script:'GEN', def:'ib', head:'Here is how partners earn with '+B,
+    q2:['Do you serve traders today?',['Yes','No']],
+    q3:['How long has your business been running?',['Under 1 year','1–3 years','3+ years']],
+    earn:['How do you earn today?',[['Fees from clients','other'],['Not earning yet','other'],['Other','other']],'Tell us in one line'] }
+];
+const SCRIPT_NAMES = { P:'Script P — Priority partner', A:'Script A', B:'Script B', C:'Script C', D:'Script D', E:'Script E', F:'Script F', G:'Script G', H:'Script H', I:'Script I', GEN:'Scripts 1 & 2' };
+const OPEN = {
+  adv_ps:'You take a share of your clients’ profits. But you only earn when they win… What about the months they don’t?',
+  adv_fee:'Your clients pay you a fee. But every trade they place earns money for someone else.',
+  algo_once:'You sell your algo once. Then it trades for months… and you never earn from it again.',
+  algo_monthly:'Your users pay you every month. Their algo trades every day. Why earn from only one of those?',
+  algo_free:'You give your algo for free. Let’s make sure the volume it creates pays you.',
+  algo_ps:'You earn when your algo makes profit. Now earn on every trade it places too.',
+  ib_low:'You already earn a rebate on every lot. Let’s see what your volume is really worth.',
+  ib_high:'You already have a strong rebate. Now let’s talk about support, payouts and growth.',
+  fr:'Your branches already pay you. What if every client they close paid you again… every month?'
+};
+const MODELS = {
+  rs:['Revenue Share','Earn [X]% of the net revenue your clients generate, paid every month for as long as they trade.'],
+  ib:['IB (Introducing Broker)','Earn $[X] for every standard lot your clients trade, paid [weekly / monthly].']
+};
+
+const S = { step:0, ans:{}, w:{}, done:false, lm:{ name:'', phone:'', consent:false, done:false } };
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = (list) => list.map((o) => Array.isArray(o) ? { label:o[0], value:o[1] } : { label:o, value:o });
+
+/* ---------- lead id, tracking, Google Sheet ---------- */
+function leadId() {
+  let id = '';
+  try { id = localStorage.getItem('bp_lead_id') || ''; } catch (e) {}
+  if (!id) id = 'L-' + Date.now().toString(36).toUpperCase() + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+  try { localStorage.setItem('bp_lead_id', id); } catch (e) {}
+  return id;
+}
+function meta() {
+  const q = new URLSearchParams(location.search);
+  return { 'Page URL': location.href, 'UTM source': q.get('utm_source') || '', 'UTM medium': q.get('utm_medium') || '', 'UTM campaign': q.get('utm_campaign') || '', 'Device': /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'Mobile' : 'Desktop' };
+}
+function send(event, fields) {
+  if (!CONFIG.SHEET_WEBHOOK_URL) return;
+  try {
+    fetch(CONFIG.SHEET_WEBHOOK_URL, { method:'POST', mode:'no-cors', keepalive:true, headers:{ 'Content-Type':'text/plain;charset=utf-8' },
+      body: JSON.stringify({ leadId: leadId(), event, at: new Date().toISOString(), fields: Object.assign(meta(), fields) }) }).catch(() => {});
+  } catch (e) {}
+}
+
+/* ---------- form logic ---------- */
+function getType() { return TYPES.find((t) => t.v === S.ans.type); }
+function val(k) { return (S.ans[k] || {}).value; }
+function lab(k) { return (S.ans[k] || {}).label || ''; }
+
+function buildSteps() {
+  const t = getType();
+  const steps = [{ key:'type', title:'Which best describes you?', help:'Pick the one closest to your business.', options: TYPES.map((x) => ({ label:x.label, value:x.v, tag: x.main ? 'Most popular' : '' })) }];
+  if (t && t.main) {
+    steps.push({ key:'p1', title:'Do you have a sales or telecalling team?', help:'This helps us match you with the right partner manager.', options: norm([['No','t0'],['1–5 callers','t1'],['6–20 callers','t2'],['20+ callers','t3']]) });
+    steps.push({ key:'p2', title:'How long has your business been running?', help:'', options: norm([['Under 1 year','y0'],['1–3 years','y1'],['3+ years','y2']]) });
+    steps.push({ key:'p3', title:'How many new clients do you add each month?', help:'', options: norm([['Under 10','c0'],['10–50','c1'],['50–200','c2'],['200+','c3']]) });
+  }
+  if (t) {
+    steps.push({ key:'q2', title:t.q2[0], help:'', options: norm(t.q2[1]) });
+    steps.push({ key:'q3', title:t.q3[0], help:'', options: norm(t.q3[1]) });
+    steps.push({ key:'earn', title:t.earn[0], help:'This helps us start from your real numbers.', options: norm(t.earn[1]), write:t.earn[2] });
+  }
+  steps.push({ key:'size', title:'How many active traders are in your network?', help:'Clients, members, students or users.', options: norm([['Under 100','s1'],['100–500','s2'],['500–2,000','s3'],['2,000+','s4']]) });
+  steps.push({ key:'model', title:'What matters most to you?', help:'', options: norm([['Steady monthly income','rs'],['Earning on every trade','ib'],['Not sure, show me both','unsure']]) });
+  steps.push({ key:'usp', text:true, title:'Tell us about your business (optional)', help:'Tell us what you do and what your USP is. The better we understand your business, the better plan we can suggest for you.' });
+  return steps;
+}
+
+function result() {
+  const t = getType();
+  if (!t) return null;
+  const priority = !!(t.main && ['t2','t3'].includes(val('p1')) && ['y1','y2'].includes(val('p2')) && ['c1','c2','c3'].includes(val('p3')));
+  let model = val('model');
+  if (!model || model === 'unsure') model = t.def === 'size' ? (['s3','s4'].includes(val('size')) ? 'rs' : 'ib') : t.def;
+  const rec = MODELS[model], alt = MODELS[model === 'rs' ? 'ib' : 'rs'];
+  const scriptKey = priority ? 'P' : t.script;
+  const chips = [S.lm.name.trim(), t.name, lab('size') ? lab('size') + ' active traders' : '', 'Interested in ' + rec[0]].filter(Boolean);
+  return { t, priority, rec, alt, scriptKey, chips,
+    headline: priority ? 'Your team already sells. Let it earn twice.' : t.head,
+    scriptLabel: priority ? SCRIPT_NAMES.P : SCRIPT_NAMES[t.script] + ' — ' + t.name,
+    opening: OPEN[val('earn')] || '' };
+}
+
+function fields(status, cur) {
+  const t = getType(), r = result();
+  return {
+    'Status': status, 'Name': S.lm.name.trim(), 'WhatsApp': S.lm.phone.trim(), 'WhatsApp consent': S.lm.consent ? 'Yes' : '',
+    'Partner type': t ? t.name : '', 'Priority lead': t && t.main ? (r.priority ? 'Yes' : 'No') : '',
+    'Sales team': lab('p1'), 'Years in business': lab('p2'), 'New clients per month': lab('p3'),
+    'Q2 question': t && S.ans.q2 ? t.q2[0] : '', 'Q2 answer': lab('q2'),
+    'Q3 question': t && S.ans.q3 ? t.q3[0] : '', 'Q3 answer': lab('q3'),
+    'Earning question': t && S.ans.earn ? t.earn[0] : '', 'Earning answer': lab('earn'), 'Exact figure': S.w.earn || '',
+    'Network size': lab('size'), 'Model chosen': lab('model'),
+    'Recommended model': status === 'Form completed' && r ? r.rec[0] : '',
+    'Script shown': status === 'Form completed' && r ? r.scriptLabel : '',
+    'Business and USP': S.w.usp || '', 'Last step reached': cur ? cur.title : ''
+  };
+}
+
+function renderForm() {
+  const card = $('formCard');
+  if (S.done) {
+    const r = result();
+    card.innerHTML =
+      '<div class="kicker">YOUR PARTNER PLAN IS READY</div>' +
+      '<h2 style="font-size:25px;line-height:1.25;margin:8px 0 12px">' + esc(r.headline) + '</h2>' +
+      (r.priority ? '<div class="prio">Priority partner: you\'ll speak with a senior partner manager.</div>' : '') +
+      '<div class="chips">' + r.chips.map((c) => '<span class="chip">' + esc(c) + '</span>').join('') + '</div>' +
+      '<p style="font-size:15px;color:#374151;line-height:1.55;margin:0 0 18px">Watch your video below, then book a call. We\'ll walk you through the numbers for your business.</p>' +
+      '<a class="btn" href="#plan" style="width:100%">See my plan and book a call</a>' +
+      '<button type="button" class="linkbtn" data-act="restart">Change my answers</button>';
+    renderPlan(r);
+    return;
+  }
+  const steps = buildSteps();
+  const idx = Math.min(S.step, steps.length - 1);
+  const cur = steps[idx];
+  const answered = cur.text || !!S.ans[cur.key];
+  let h = '<div class="meta"><span>Step ' + (idx + 1) + ' of ' + steps.length + '</span><span>About 1 minute</span></div>' +
+    '<div class="bar"><i style="width:' + Math.round((idx + 1) / steps.length * 100) + '%"></i></div>' +
+    '<h2>' + esc(cur.title) + '</h2>' + (cur.help ? '<p class="help">' + esc(cur.help) + '</p>' : '<div style="height:12px"></div>');
+  if (!cur.text) {
+    h += '<div class="opts">' + cur.options.map((o, i) => {
+      const on = cur.key === 'type' ? S.ans.type === o.value : lab(cur.key) === o.label;
+      return '<button type="button" class="opt' + (o.tag ? ' main' : '') + (on ? ' on' : '') + '" data-opt="' + i + '" aria-pressed="' + on + '"><span>' + esc(o.label) + '</span>' + (o.tag ? '<span class="tag">' + esc(o.tag) + '</span>' : '') + '</button>';
+    }).join('') + '</div>';
+    if (cur.write && S.ans[cur.key]) {
+      h += '<label class="f" for="writein">Exact figure (optional)</label><input class="inp" id="writein" type="text" placeholder="' + esc(cur.write) + '" value="' + esc(S.w[cur.key] || '') + '">';
+    }
+  } else {
+    h += '<label class="f" for="usp" style="margin-top:0">What do you do, and what makes you different?</label>' +
+      '<textarea class="inp" id="usp" rows="5" maxlength="500" placeholder="e.g. We run a gold signal service with 1,200 members and a 15-person telecalling team. Our results are tracked publicly.">' + esc(S.w.usp || '') + '</textarea>';
+  }
+  h += '<div class="navbtns">' + (idx > 0 ? '<button type="button" class="btn btn-ghost" data-act="back">Back</button>' : '') +
+    '<button type="button" class="btn" data-act="next"' + (answered ? '' : ' disabled') + '>' + (idx === steps.length - 1 ? 'Show my plan' : 'Next') + '</button></div>';
+  card.innerHTML = h;
+  card._steps = steps; card._idx = idx;
+}
+
+function renderPlan(r) {
+  $('plan').classList.remove('hide');
+  $('planHead').textContent = r.headline;
+  const src = CONFIG.VIDEOS[r.scriptKey];
+  if (src) {
+    $('video').innerHTML = /\.mp4($|\?)/i.test(src)
+      ? '<video src="' + esc(src) + '" controls playsinline></video>'
+      : '<iframe src="' + esc(src) + '" title="Partner video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    $('video').style.padding = '0';
+  } else {
+    $('video').innerHTML = '<div class="play"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>' +
+      '<div class="vlabel">VIDEO · ' + esc(r.scriptLabel) + '</div>' + (r.opening ? '<div class="vquote">“' + esc(r.opening) + '”</div>' : '');
+  }
+  $('figure').innerHTML = S.w.earn ? '<strong>Your current pricing:</strong> ' + esc(S.w.earn) : '';
+  $('recName').textContent = r.rec[0]; $('recText').textContent = r.rec[1];
+  $('altName').textContent = r.alt[0]; $('altText').textContent = r.alt[1];
+  $('callText').textContent = r.priority ? 'A 30-minute call with a senior partner manager.' : 'A 20-minute call with a partner manager.';
+  $('prefill').innerHTML = r.chips.map((c) => '<div style="font-size:15px;padding:4px 0">✓ ' + esc(c) + '</div>').join('');
+  const cal = $('cal');
+  if (CONFIG.BOOKING_URL) {
+    const u = new URL(CONFIG.BOOKING_URL);
+    if (S.lm.name) u.searchParams.set('name', S.lm.name.trim());
+    u.searchParams.set('notes', [r.t.name, lab('size') + ' active traders', 'Model: ' + r.rec[0], r.priority ? 'PRIORITY' : '', 'WhatsApp: ' + S.lm.phone.trim(), 'Lead ID: ' + leadId()].filter(Boolean).join(' | '));
+    cal.className = 'cal live';
+    cal.innerHTML = '<iframe src="' + esc(u.toString()) + '" title="Book your partner call"></iframe>';
+  } else {
+    cal.className = 'cal';
+    cal.innerHTML = '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#64748B" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>' +
+      '<div style="font-weight:700;color:#111827;margin-top:10px">Booking calendar</div><div style="font-size:14px;margin-top:6px;max-width:300px;line-height:1.5">Add your Cal.com link in CONFIG.BOOKING_URL to show live time slots here.</div>';
+  }
+}
+
+$('formCard').addEventListener('click', (e) => {
+  const card = $('formCard');
+  const opt = e.target.closest('[data-opt]');
+  const act = e.target.closest('[data-act]');
+  if (opt) {
+    const cur = card._steps[card._idx];
+    const o = cur.options[+opt.dataset.opt];
+    S.ans[cur.key] = cur.key === 'type' ? o.value : { label:o.label, value:o.value };
+    renderForm();
+    return;
+  }
+  if (!act) return;
+  if (act.dataset.act === 'back') { S.step = Math.max(0, card._idx - 1); renderForm(); }
+  if (act.dataset.act === 'next') {
+    const steps = card._steps, idx = card._idx, cur = steps[idx];
+    if (!(cur.text || S.ans[cur.key])) return;
+    if (idx === steps.length - 1) { S.done = true; send('form_completed', fields('Form completed', cur)); renderForm(); $('plan').scrollIntoView({ behavior:'smooth' }); }
+    else { send('step_answered', fields('Form in progress', cur)); S.step = idx + 1; renderForm(); }
+  }
+  if (act.dataset.act === 'restart') { S.done = false; S.step = 0; $('plan').classList.add('hide'); renderForm(); }
+});
+$('formCard').addEventListener('input', (e) => {
+  if (e.target.id === 'writein') S.w.earn = e.target.value;
+  if (e.target.id === 'usp') S.w.usp = e.target.value;
+});
+
+/* ---------- lead magnet popup ---------- */
+function openGate() {
+  if (S.lm.done) return;
+  $('gate').classList.remove('hide');
+  document.body.classList.add('locked');
+  setTimeout(() => $('lmName').focus(), 50);
+}
+$('gateForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = $('lmName').value.trim(), phone = $('lmPhone').value.trim(), consent = $('lmConsent').checked;
+  const digits = phone.replace(/[^0-9]/g, '');
+  let err = '';
+  if (name.length < 2) err = 'Please enter your name.';
+  else if (!phone.startsWith('+') || digits.length < 8 || digits.length > 15) err = 'Please enter your WhatsApp number with country code, e.g. +971 50 123 4567.';
+  else if (!consent) err = 'Please tick the box so we can send the guide on WhatsApp.';
+  if (err) { $('lmErr').textContent = err; $('lmErr').classList.remove('hide'); return; }
+  S.lm = { name, phone, consent, done:true };
+  try { localStorage.setItem('bp_lm', JSON.stringify({ name, phone })); } catch (e2) {}
+  send('popup_submitted', { 'Status':'Popup submitted', 'Name':name, 'WhatsApp':phone, 'WhatsApp consent':'Yes' });
+  $('gate').classList.add('hide');
+  document.body.classList.remove('locked');
+  if (S.done) renderForm();
+});
+['lmName','lmPhone','lmConsent'].forEach((id) => $(id).addEventListener('input', () => $('lmErr').classList.add('hide')));
+
+/* ---------- start ---------- */
+try {
+  const saved = JSON.parse(localStorage.getItem('bp_lm') || 'null');
+  if (saved && saved.name && saved.phone) S.lm = { name:saved.name, phone:saved.phone, consent:true, done:true };
+} catch (e) {}
+renderForm();
+setTimeout(openGate, CONFIG.POPUP_DELAY_MS);
+</script>
+</body>
+</html>
